@@ -1,0 +1,7 @@
+.env
+*.pem
+*.ppk
+*.key
+credentials
+.aws/
+.DS_Store
